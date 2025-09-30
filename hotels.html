@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отели - ЦАО "Евразия"</title>
+    <meta name="description" content="Отели в ЦАО Евразия - комфортное размещение рядом с трассами">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Custom Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0093dd',
+                        'primary-dark': '#0080dd',
+                        'eurasia-teal': '#00a896',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans antialiased bg-white">
+    
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <!-- Logo -->
+                <a href="index.html" class="flex items-center gap-2">
+                    <div class="w-10 h-10 bg-eurasia-teal rounded-lg flex items-center justify-center">
+                        <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold text-gray-900">Евразия</span>
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-8">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition-colors">Главная</a>
+                    <a href="tubing.html" class="text-gray-600 hover:text-primary transition-colors">Тюбинг</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">Горные лыжи</a>
+                    <a href="bbq.html" class="text-gray-600 hover:text-primary transition-colors">BBQ площадки</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">Сноуборд</a>
+                    <a href="hotels.html" class="text-gray-900 hover:text-primary font-medium transition-colors">Отели</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors">Контакты</a>
+                </nav>
+                
+                <!-- CTA Button -->
+                <a href="#" class="hidden lg:inline-block bg-primary hover:bg-primary-dark text-white px-6 py-2.5 rounded-lg font-medium transition-colors">
+                    Забронировать
+                </a>
+                
+                <!-- Mobile Menu Button -->
+                <button class="lg:hidden p-2" id="mobile-menu-btn">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <nav id="mobile-menu" class="hidden lg:hidden pb-4">
+                <div class="flex flex-col gap-3">
+                    <a href="index.html" class="text-gray-600 hover:text-primary transition-colors py-2">Главная</a>
+                    <a href="tubing.html" class="text-gray-600 hover:text-primary transition-colors py-2">Тюбинг</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors py-2">Горные лыжи</a>
+                    <a href="bbq.html" class="text-gray-600 hover:text-primary transition-colors py-2">BBQ площадки</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors py-2">Сноуборд</a>
+                    <a href="hotels.html" class="text-gray-900 hover:text-primary font-medium transition-colors py-2">Отели</a>
+                    <a href="#" class="text-gray-600 hover:text-primary transition-colors py-2">Контакты</a>
+                    <a href="#" class="bg-primary text-white px-6 py-2.5 rounded-lg font-medium text-center mt-2">Забронировать</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section class="relative bg-gradient-to-br from-indigo-600 to-purple-700 text-white overflow-hidden">
+            <div class="absolute inset-0 opacity-30">
+                <img src="/placeholder.svg?height=600&width=1920" alt="" class="w-full h-full object-cover">
+            </div>
+            <div class="container mx-auto px-4 py-20 lg:py-32 relative z-10">
+                <div class="max-w-3xl">
+                    <h1 class="text-4xl lg:text-6xl font-bold mb-6 leading-tight">
+                        Отели ЦАО "Евразия"
+                    </h1>
+                    <p class="text-lg lg:text-xl mb-8 text-indigo-100">
+                        Комфортное размещение рядом с трассами. Современные номера с прекрасным видом на горы.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#hotels" class="bg-white text-indigo-600 hover:bg-indigo-50 px-8 py-3 rounded-lg font-semibold transition-colors">
+                            Выбрать номер
+                        </a>
+                        <a href="#" class="border-2 border-white text-white hover:bg-white hover:text-indigo-600 px-8 py-3 rounded-lg font-semibold transition-colors">
+                            Забронировать
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hotels Section -->
+        <section id="hotels" class="py-16 lg:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                        Наши отели
+                    </h2>
+                    <p class="text-lg text-gray-600">Выберите подходящий вариант размещения</p>
+                </div>
+                
+                <!-- Hotel Cards -->
+                <div class="grid lg:grid-cols-2 gap-8 mb-16">
+                    <!-- Hotel 1 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="relative h-64">
+                            <img src="/placeholder.svg?height=400&width=600" alt="Отель Евразия" class="w-full h-full object-cover">
+                            <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                4★
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Отель "Евразия"</h3>
+                            <p class="text-gray-600 mb-6">
+                                Главный отель комплекса с современными номерами и полным спектром услуг. Расположен в 50 метрах от подъемника.
+                            </p>
+                            
+                            <div class="space-y-3 mb-6">
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Wi-Fi и ТВ</span>
+                                </div>
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Ресторан и бар</span>
+                                </div>
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Сауна и джакузи</span>
+                                </div>
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Парковка</span>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <span class="text-gray-600">от</span>
+                                    <span class="text-3xl font-bold text-gray-900 ml-2">5 000 ₽</span>
+                                    <span class="text-gray-600">/ночь</span>
+                                </div>
+                                <a href="#" class="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                                    Забронировать
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Hotel 2 -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                        <div class="relative h-64">
+                            <img src="/placeholder.svg?height=400&width=600" alt="Гостевой дом" class="w-full h-full object-cover">
+                            <div class="absolute top-4 right-4 bg-primary text-white px-3 py-1 rounded-full text-sm font-semibold">
+                                3★
+                            </div>
+                        </div>
+                        <div class="p-8">
+                            <h3 class="text-2xl font-bold text-gray-900 mb-3">Гостевой дом "Уют"</h3>
+                            <p class="text-gray-600 mb-6">
+                                Уютный гостевой дом с домашней атмосферой. Идеально подходит для семейного отдыха. В 100 метрах от трасс.
+                            </p>
+                            
+                            <div class="space-y-3 mb-6">
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Wi-Fi и ТВ</span>
+                                </div>
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Общая кухня</span>
+                                </div>
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Камин в холле</span>
+                                </div>
+                                <div class="flex items-center gap-3 text-gray-700">
+                                    <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                                    </svg>
+                                    <span>Парковка</span>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <span class="text-gray-600">от</span>
+                                    <span class="text-3xl font-bold text-gray-900 ml-2">3 000 ₽</span>
+                                    <span class="text-gray-600">/ночь</span>
+                                </div>
+                                <a href="#" class="bg-primary hover:bg-primary-dark text-white px-6 py-3 rounded-lg font-semibold transition-colors">
+                                    Забронировать
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Room Types Section -->
+        <section class="py-16 lg:py-24 bg-gray-50">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                        Типы номеров
+                    </h2>
+                    <p class="text-lg text-gray-600">Различные варианты размещения для вашего комфорта</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Standard Room -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <div class="relative h-48">
+                            <img src="/placeholder.svg?height=300&width=400" alt="Стандарт" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Стандарт</h3>
+                            <p class="text-gray-600 mb-4">Уютный номер с двуспальной кроватью</p>
+                            <ul class="space-y-2 text-sm text-gray-600 mb-4">
+                                <li>• 20 м²</li>
+                                <li>• 1-2 гостя</li>
+                                <li>• Душ</li>
+                            </ul>
+                            <div class="text-2xl font-bold text-gray-900">3 000 ₽</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Comfort Room -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <div class="relative h-48">
+                            <img src="/placeholder.svg?height=300&width=400" alt="Комфорт" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Комфорт</h3>
+                            <p class="text-gray-600 mb-4">Просторный номер с зоной отдыха</p>
+                            <ul class="space-y-2 text-sm text-gray-600 mb-4">
+                                <li>• 30 м²</li>
+                                <li>• 2-3 гостя</li>
+                                <li>• Ванна</li>
+                            </ul>
+                            <div class="text-2xl font-bold text-gray-900">5 000 ₽</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Suite Room -->
+                    <div class="bg-white rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                        <div class="relative h-48">
+                            <img src="/placeholder.svg?height=300&width=400" alt="Люкс" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Люкс</h3>
+                            <p class="text-gray-600 mb-4">Роскошный номер с панорамным видом</p>
+                            <ul class="space-y-2 text-sm text-gray-600 mb-4">
+                                <li>• 45 м²</li>
+                                <li>• 2-4 гостя</li>
+                                <li>• Джакузи</li>
+                            </ul>
+                            <div class="text-2xl font-bold text-gray-900">8 000 ₽</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Amenities Section -->
+        <section class="py-16 lg:py-24 bg-white">
+            <div class="container mx-auto px-4">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-12 text-center">
+                    Удобства и услуги
+                </h2>
+                
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Бесплатный Wi-Fi</h3>
+                        <p class="text-sm text-gray-600">Высокоскоростной интернет во всех номерах</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Круглосуточная стойка</h3>
+                        <p class="text-sm text-gray-600">Регистрация в любое время суток</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Завтрак включен</h3>
+                        <p class="text-sm text-gray-600">Шведский стол каждое утро</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-semibold text-gray-900 mb-2">Безопасность</h3>
+                        <p class="text-sm text-gray-600">Охрана и видеонаблюдение 24/7</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <!-- Company Info -->
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-10 h-10 bg-eurasia-teal rounded-lg flex items-center justify-center">
+                            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold">Евразия</span>
+                    </div>
+                    <p class="text-gray-400 text-sm">
+                        Центр активного отдыха для всей семьи
+                    </p>
+                </div>
+                
+                <!-- Navigation -->
+                <div>
+                    <h3 class="font-semibold mb-4">Навигация</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white transition-colors">Главная</a></li>
+                        <li><a href="tubing.html" class="text-gray-400 hover:text-white transition-colors">Тюбинг</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Горные лыжи</a></li>
+                        <li><a href="bbq.html" class="text-gray-400 hover:text-white transition-colors">BBQ площадки</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Services -->
+                <div>
+                    <h3 class="font-semibold mb-4">Услуги</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Аренда инвентаря</a></li>
+                        <li><a href="hotels.html" class="text-gray-400 hover:text-white transition-colors">Отели</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Инструкторы</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors">Групповые занятия</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact -->
+                <div>
+                    <h3 class="font-semibold mb-4">Контакты</h3>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>г. Киров, ул. Горная, 1</li>
+                        <li>Тел: +7 (833) 123-45-67</li>
+                        <li>Email: info@eurasia.ru</li>
+                        <li class="pt-2">
+                            <div class="flex gap-3">
+                                <a href="#" class="w-8 h-8 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition-colors" aria-label="VK">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M15.07 2H8.93C3.33 2 2 3.33 2 8.93v6.14C2 20.67 3.33 22 8.93 22h6.14c5.6 0 6.93-1.33 6.93-6.93V8.93C22 3.33 20.67 2 15.07 2z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="w-8 h-8 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition-colors" aria-label="Telegram">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="w-8 h-8 bg-gray-800 hover:bg-primary rounded-full flex items-center justify-center transition-colors" aria-label="Instagram">
+                                    <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="M12 2c2.717 0 3.056.01 4.122.06 1.065.05 1.79.217 2.428.465.66.254 1.216.598 1.772 1.153a4.908 4.908 0 0 1 1.153 1.772c.247.637.415 1.363.465 2.428.047 1.066.06 1.405.06 4.122 0 2.717-.01 3.056-.06 4.122-.05 1.065-.218 1.79-.465 2.428a4.883 4.883 0 0 1-1.153 1.772 4.915 4.915 0 0 1-1.772 1.153c-.637.247-1.363.415-2.428.465-1.066.047-1.405.06-4.122.06-2.717 0-3.056-.01-4.122-.06-1.065-.05-1.79-.218-2.428-.465a4.89 4.89 0 0 1-1.772-1.153 4.904 4.904 0 0 1-1.153-1.772c-.248-.637-.415-1.363-.465-2.428C2.013 15.056 2 14.717 2 12c0-2.717.01-3.056.06-4.122.05-1.066.217-1.79.465-2.428a4.88 4.88 0 0 1 1.153-1.772A4.897 4.897 0 0 1 5.45 2.525c.638-.248 1.362-.415 2.428-.465C8.944 2.013 9.283 2 12 2zm0 5a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm6.5-.25a1.25 1.25 0 0 0-2.5 0 1.25 1.25 0 0 0 2.5 0zM12 9a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8 text-center text-sm text-gray-400">
+                <p>&copy; 2025 ЦАО "Евразия". Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Script -->
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

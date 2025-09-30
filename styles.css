@@ -1,0 +1,29 @@
+/* Custom styles for smooth transitions and hover effects */
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom hover effects for cards */
+.group:hover img {
+  transform: scale(1.05);
+}
+
+/* Smooth transitions for all interactive elements */
+a,
+button {
+  transition: all 0.3s ease;
+}
+
+/* Custom focus styles for accessibility */
+a:focus,
+button:focus {
+  outline: 2px solid #0093dd;
+  outline-offset: 2px;
+}
+
+/* Ensure images load smoothly */
+img {
+  image-rendering: -webkit-optimize-contrast;
+}
